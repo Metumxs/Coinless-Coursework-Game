@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ladder
+  - Exit
+  - Spikes
+  - Bug
+  - Coin
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Climbing
+  - Plants
+  - Player
+  - Background
+  - Bouncing
+  - Enemies
+  - DeadPlayer
+  - Hazards
+  - Bullets
+  - Interactables
+  - 
+  - Particles
+  - PostProcessingGameplay
+  - PostProcessingUI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 469391607
+    locked: 0
+  - name: Climbing
+    uniqueID: 2052450157
+    locked: 0
+  - name: Hazards
+    uniqueID: 3576923775
+    locked: 0
+  - name: Interactables
+    uniqueID: 2006242427
+    locked: 0
+  - name: Enemies
+    uniqueID: 3353805631
+    locked: 0
+  - name: Pickups
+    uniqueID: 3220448645
+    locked: 0
+  - name: Bouncing
+    uniqueID: 3624227257
+    locked: 0
+  - name: Particles
+    uniqueID: 3531375383
+    locked: 0
+  - name: Player
+    uniqueID: 632224985
+    locked: 0
+  - name: Plants
+    uniqueID: 894663263
+    locked: 0
+  - name: Water
+    uniqueID: 3265052923
+    locked: 0
+  - name: Platforms
+    uniqueID: 1486601269
+    locked: 0

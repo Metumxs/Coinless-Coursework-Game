@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: f136567f0f4b98a4395239b0d395da75
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _gameConfig: {fileID: 11400000, guid: 8aa9543600f1a094e8c146ac35adce87, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

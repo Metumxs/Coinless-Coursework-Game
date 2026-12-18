@@ -1,0 +1,38 @@
+fileFormatVersion: 2
+guid: 69b130821d7afba4a894382cecffedfb
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Roboto Condensed
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 0b2eb07cd9336ae499ea81814365d2d4, type: 3}
+  - {fileID: 12800000, guid: 8041c0c247be350488dd5b4e67019bdb, type: 3}
+  - {fileID: 12800000, guid: 49c8f7b065126a54fb0f091a032340c7, type: 3}
+  - {fileID: 12800000, guid: 901753e2305737c4a843c60500f3f7d8, type: 3}
+  - {fileID: 12800000, guid: a6428228862a8d4418a7154f5e2dd920, type: 3}
+  - {fileID: 12800000, guid: 7e00660911d36d1448f84b01500a41de, type: 3}
+  - {fileID: 12800000, guid: 21110a907f2835a4eb075f861e8b635b, type: 3}
+  - {fileID: 12800000, guid: 37e8060350c00174282902f58db13cd2, type: 3}
+  - {fileID: 12800000, guid: 2cf1b29242fd2224c98b2dbf28b83971, type: 3}
+  - {fileID: 12800000, guid: b6d23daeec1b952408df70029f4aeff4, type: 3}
+  - {fileID: 12800000, guid: 2f939e1bddeb53740af9b8dade261438, type: 3}
+  - {fileID: 12800000, guid: eb9decf4bc1083a4d96833259c3a93a7, type: 3}
+  - {fileID: 12800000, guid: e009d40fe6caf9e40b12936c4dde13f7, type: 3}
+  - {fileID: 12800000, guid: b15c0ed9612d1624cbad3fb0b0a86b9c, type: 3}
+  - {fileID: 12800000, guid: a676880fe4ab1544fa6c1fc8e84bff40, type: 3}
+  - {fileID: 12800000, guid: 464090242589cc349b2c3fcbff984619, type: 3}
+  - {fileID: 12800000, guid: a47b6f18fc5920d4a84c30c6574a10e9, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

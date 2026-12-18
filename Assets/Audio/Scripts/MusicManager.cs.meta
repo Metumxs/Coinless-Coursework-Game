@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9b15064fb90fcb74397633385b4157b3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _gameConfig: {fileID: 11400000, guid: 8aa9543600f1a094e8c146ac35adce87, type: 2}
+  - mainMenuMusic: {instanceID: 0}
+  - gameplayMusic: {instanceID: 0}
+  - endScreenMusic: {instanceID: 0}
+  - scoresScreenMusic: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

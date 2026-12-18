@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3277883435884269391
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6786787305661944731}
+  - component: {fileID: 9127570040051229370}
+  m_Layer: 0
+  m_Name: SFXManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6786787305661944731
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3277883435884269391}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 10.449963, y: -42.207638, z: 8.647984}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9127570040051229370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3277883435884269391}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f09446c43a16bc4590db76044e1032c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _controllerVolume: 1
+  _playerJump:
+    clip: {fileID: 8300000, guid: 87290462cbb7acd4ebef45df1b4e70fb, type: 3}
+    volume: 0.19
+    soundName: 
+  _playerDoubleJump:
+    clip: {fileID: 8300000, guid: c4db665f1aca943499972d704420e831, type: 3}
+    volume: 0.033
+    soundName: 
+  _trampolineBounce:
+    clip: {fileID: 8300000, guid: cbb86581f721ea846926d2228a9dee05, type: 3}
+    volume: 0.09
+    soundName: 
+  _playerShoot:
+    clip: {fileID: 8300000, guid: 48cf54eb813581c43b5c2172eced820f, type: 3}
+    volume: 0.15
+    soundName: 
+  _bulletDestroy:
+    clip: {fileID: 8300000, guid: 57fc5a2ef18d97e48931602afd43662f, type: 3}
+    volume: 0.175
+    soundName: 
+  _playerDeath:
+    clip: {fileID: 8300000, guid: 173bc6b737487e04ab6d846fc55b865e, type: 3}
+    volume: 0.1
+    soundName: 
+  _playerRespawn:
+    clip: {fileID: 8300000, guid: c9337e59eef0c7341ba2b72ac253c1a4, type: 3}
+    volume: 1
+    soundName: 
+  _playerEnterWater:
+    clip: {fileID: 8300000, guid: f85a2f49cb5a07345a03d37bfafcedb2, type: 3}
+    volume: 0.2
+    soundName: 
+  _playerTouchSpikes:
+    clip: {fileID: 8300000, guid: 0c22258b9423453469dc6a9e94a50246, type: 3}
+    volume: 0.51
+    soundName: 
+  _playerTouchBug:
+    clip: {fileID: 8300000, guid: 36c8b258e6509bb4a8211f74856fb0ac, type: 3}
+    volume: 0.3
+    soundName: 
+  _levelExit:
+    clip: {fileID: 8300000, guid: f76637c08a3e2514eb5dab8ab8504cc7, type: 3}
+    volume: 0.33
+    soundName: 
+  _collectCoin:
+    clip: {fileID: 8300000, guid: 005934f218504c54bbe7e9d19e15cb2c, type: 3}
+    volume: 0.09
+    soundName: 
+  _bugEnemyDeath:
+    clip: {fileID: 8300000, guid: 046dd11351f82944ea9660868fc8d27b, type: 3}
+    volume: 0.11
+    soundName: 
